@@ -1,0 +1,18 @@
+实验完成。
+                     task   model  accuracy  weighted_precision  weighted_recall  weighted_f1  macro_f1
+binary_normal_vs_abnormal    随机森林  0.883106            0.905302         0.883106     0.891728  0.744868
+binary_normal_vs_abnormal 线性支持向量机  0.823932            0.891588         0.823932     0.847758  0.679562
+          multiclass_aami    随机森林  0.906788            0.908247         0.906788     0.906712  0.489124
+          multiclass_aami 线性支持向量机  0.861100            0.914146         0.861100     0.886678  0.501666
+
+R 峰检测汇总：
+{
+  "records": 44,
+  "mean_sensitivity": 0.9908011890037254,
+  "mean_positive_predictive_value": 0.9875095661718433,
+  "total_detected_peaks": 101040,
+  "total_annotated_beats": 100718,
+  "total_true_positive": 99915,
+  "total_false_positive": 1125,
+  "total_false_negative": 803
+}

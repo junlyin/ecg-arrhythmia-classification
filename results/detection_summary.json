@@ -1,0 +1,10 @@
+{
+  "records": 44,
+  "mean_sensitivity": 0.9908011890037254,
+  "mean_positive_predictive_value": 0.9875095661718433,
+  "total_detected_peaks": 101040,
+  "total_annotated_beats": 100718,
+  "total_true_positive": 99915,
+  "total_false_positive": 1125,
+  "total_false_negative": 803
+}
