@@ -1,8 +1,6 @@
-# BMSP ECG Arrhythmia Classification（中文审阅稿）
+# BMSP ECG Arrhythmia Classification
 
 本项目基于 MIT-BIH Arrhythmia Database，实现心电信号预处理、R 峰检测、心拍分割、特征提取、机器学习分类和结果可视化。
-
-> 本 README 当前为中文审阅稿；最终提交前需按课程要求转换为英文 PDF。
 
 ## 1. 环境
 
